@@ -4,7 +4,7 @@
   "description": "CISC 886 Lab 8 - CI/CD multi-container app with MongoDB",
   "main": "app.js",
   "scripts": {
-    "start": "node app.js"
+    "start": "node init && node app.js"
   },
   "dependencies": {
     "express": "^4.18.2",
